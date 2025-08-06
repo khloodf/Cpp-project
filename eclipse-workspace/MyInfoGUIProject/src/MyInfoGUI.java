@@ -12,7 +12,7 @@ public class MyInfoGUI {
         JLabel nameLabel = new JLabel("My name is Khulood");
         nameLabel.setBounds(50, 30, 200, 20);
 
-        JLabel ageLabel = new JLabel("I am 32 years old");
+        JLabel ageLabel = new JLabel("I am 24 years old");
         ageLabel.setBounds(50, 60, 200, 20);
 
         frame.add(nameLabel);
